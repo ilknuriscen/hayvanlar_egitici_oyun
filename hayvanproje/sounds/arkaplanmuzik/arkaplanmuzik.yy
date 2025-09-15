@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"arkaplanmuzik",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":160.056,
+  "name":"arkaplanmuzik",
+  "parent":{
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"arkaplanmuzik.mp3",
+  "type":0,
+  "volume":1.0,
+}
